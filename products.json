@@ -1,0 +1,44 @@
+[
+    {
+        "id": "THRIFT-001",
+        "title": "Vintage Nike Crewneck",
+        "category": "Pria",
+        "subcategory": "Sweater",
+        "price": 125000,
+        "size": "L",
+        "ptp_cm": 60,
+        "length_cm": 70,
+        "brand": "Nike",
+        "grading": "Excellent",
+        "defect": "Tidak ada defect fatal, kondisi karet lengan dan lingkar bawah masih sangat kencang.",
+        "status": "READY"
+    },
+    {
+        "id": "THRIFT-002",
+        "title": "Carhartt Detroit Jacket",
+        "category": "Pria",
+        "subcategory": "Jaket",
+        "price": 150000,
+        "size": "XL",
+        "ptp_cm": 65,
+        "length_cm": 72,
+        "brand": "Carhartt",
+        "grading": "Good Condition",
+        "defect": "Warna sedikit memudar merata karena pemakaian alami, terdapat kikis halus tipis di ujung lengan kanan.",
+        "status": "READY"
+    },
+    {
+        "id": "THRIFT-003",
+        "title": "Flannel Uniqlo Blue",
+        "category": "Wanita",
+        "subcategory": "Kemeja",
+        "price": 75000,
+        "size": "M",
+        "ptp_cm": 56,
+        "length_cm": 68,
+        "brand": "Uniqlo",
+        "grading": "Like New",
+        "defect": "Kondisi sangat prima layaknya baru, warna pekat, kancing lengkap, serat kain aman.",
+        "status": "READY"
+    }
+]
